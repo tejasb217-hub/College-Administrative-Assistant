@@ -1,0 +1,63 @@
+# GIST AI Assistant — dark glass theme
+# Tokens for every native Streamlit element; the glass surfaces live in app/glass.css.
+
+[theme]
+base = "dark"
+primaryColor = "#6355f5"
+backgroundColor = "#070b18"
+secondaryBackgroundColor = "#111a33"
+textColor = "#e8ecf9"
+linkColor = "#a5b4fc"
+codeBackgroundColor = "#131c36"
+codeTextColor = "#e2e8f0"
+borderColor = "#27324f"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "1rem"
+buttonRadius = "0.85rem"
+
+# Typography
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 15
+baseFontWeight = 400
+codeFontSize = "0.85rem"
+headingFontSizes = ["30px", "24px", "20px", "17px", "15px", "13px"]
+headingFontWeights = [700, 700, 600, 600, 600, 500]
+linkUnderline = false
+
+# Page spacing
+paddingTop = "1.25rem"
+paddingBottom = "3rem"
+
+# Semantic + chart colors
+greenColor = "#34d399"
+redColor = "#f87171"
+yellowColor = "#fbbf24"
+orangeColor = "#fb923c"
+blueColor = "#60a5fa"
+violetColor = "#a78bfa"
+grayColor = "#94a3b8"
+chartCategoricalColors = ["#818cf8", "#c084fc", "#38bdf8", "#34d399", "#fbbf24", "#fb7185", "#94a3b8"]
+
+[theme.sidebar]
+backgroundColor = "#070b17"
+secondaryBackgroundColor = "#101a33"
+codeBackgroundColor = "#101a33"
+codeTextColor = "#e2e8f0"
+textColor = "#e8ecf9"
+borderColor = "#1f2a47"
+primaryColor = "#6355f5"
+linkColor = "#a5b4fc"
+paddingTop = "1.25rem"
+paddingBottom = "1.5rem"
+
+[server]
+headless = true
+
+[client]
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false
